@@ -2,10 +2,10 @@
 
 - **Mã đề:** 08
 - **Họ tên:** Nguyễn Đức Huy
-- **Lớp:** 
-- **Link repository:** 
+- **Lớp:*cntt5* 
+- **Link repository:*https://github.com/DucHuyNguyenn/CNTT5_CTDL-GT_H01* 
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:*https://share.gemini.google/LeMjlkXKG7xW*
   - 
 
 ---
