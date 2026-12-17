@@ -5,9 +5,7 @@ def tong_kg(ds_kg):
     """Tổng số kg đồ trong list ds_kg, tính bằng đệ quy.
     Ví dụ: tong_kg([5, 3, 8]) trả 16; tong_kg([]) trả 0."""
     # HOAN_THIEN
-    current = 0
-    if current > len(tong_kg):
-        return
+    pass
 
 
 def la_doi_xung(ma):
