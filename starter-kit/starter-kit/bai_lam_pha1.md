@@ -1,10 +1,10 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 08
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
+- **Họ tên:*Nguyen Duc Huy*
+- **Lớp:*cntt5*
+- **Link repository:*https://github.com/DucHuyNguyenn/CNTT5_CTDL-GT_H01*
+- **Hệ điều hành (Windows/macOS):*window*
 - **Phiên bản Python (gõ `python --version`):**
 
 ## 4.1. Phân tích độ phức tạp
